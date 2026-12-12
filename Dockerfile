@@ -1,4 +1,4 @@
-FROM node:8-alpine
+FROM node:26-alpine
 WORKDIR /app
 COPY dapr-output/ .
 RUN npm install

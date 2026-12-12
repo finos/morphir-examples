@@ -7,7 +7,7 @@ use_versions_host = false
 
 [tools]
 "npm:@fission-ai/openspec" = "2.2.0"
-node = "24"
+node = "26"
 elm = "0.19.2"
 actionlint = "1.7.12"
 
